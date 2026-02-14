@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Simmii ❤️</title>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://files.catbox.moe/7q8r0x.mp3" type="audio/mpeg">
+</audio>
+
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#ff6a88,#ff99ac);
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+.card{
+  background:rgba(255,255,255,0.18);
+  padding:30px;
+  border-radius:22px;
+  max-width:520px;
+  margin:auto;
+  animation:fade 0.8s;
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+button{
+  background:white;
+  color:#ff4f7b;
+  border:none;
+  padding:12px 26px;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  margin:10px 0;
+}
+button:hover{background:#ffe6ec}
+.hidden{display:none}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div class="card" id="intro">
+<h1>Simmii ❤️</h1>
+<p>
+Taara na disse ya chann kho jaawe,<br>
+kuch na howe ya sab ho jaawe…<br>
+<strong>tenu sang rakhna</strong> 🤍
+</p>
+<button onclick="next('intro','q1')">Start 💫</button>
+</div>
+
+<!-- QUIZ 1 -->
+<div class="card hidden" id="q1">
+<h2>💌 Question 1</h2>
+<p>
+Agar sab kuch badal jaaye,<br>
+main kya choose karunga?
+</p>
+<button onclick="correct('q1','p1')">Tenu ❤️</button>
+<button onclick="wrong()">Khud ko</button>
+<button onclick="wrong()">Kismat ko</button>
+</div>
+
+<!-- POETRY 1 -->
+<div class="card hidden" id="p1">
+<p>
+Dooron dooron main vekhan tenu soniyo,<br>
+<strong>kahaan tu, kahaan main</strong> 🥺<br><br>
+
+Par chahe faasle ho ya raaste,<br>
+dil ko sukoon sirf tumse milta hai.
+</p>
+<button onclick="next('p1','q2')">Continue 💕</button>
+</div>
+
+<!-- QUIZ 2 -->
+<div class="card hidden" id="q2">
+<h2>💗 Question 2</h2>
+<p>
+Mujhe tumhari kaunsi baat<br>
+sabse zyada pasand hai?
+</p>
+<button onclick="wrong()">Tumhari zid</button>
+<button onclick="correct('q2','p2')">Tumhari simplicity ✨</button>
+<button onclick="wrong()">Tumhari attitude</button>
+</div>
+
+<!-- POETRY 2 -->
+<div class="card hidden" id="p2">
+<p>
+Sochu ke milni te bolaanga ki…<br>
+<strong>teri taan gallan’ch shayari</strong> ✨<br><br>
+
+Main mitti da banda haan,<br>
+<strong>tu taan pari ae</strong> 💖
+</p>
+<button onclick="next('p2','q3')">Aage ➝</button>
+</div>
+
+<!-- QUIZ 3 -->
+<div class="card hidden" id="q3">
+<h2>💞 Question 3</h2>
+<p>
+Ishq agar raasta ho,<br>
+toh uska end point kya hai?
+</p>
+<button onclick="correct('q3','final')">Tum ❤️</button>
+<button onclick="wrong()">Manzil</button>
+<button onclick="wrong()">Safar</button>
+</div>
+
+<!-- FINAL -->
+<div class="card hidden" id="final">
+<p>
+Raasta na maane,<br>
+<strong>tu jahaan, main wahaan</strong> ❤️<br><br>
+
+Tum meri aadat nahi ho,<br>
+tum meri **choice** ho —<br>
+roz, bina kisi wajah ke.<br><br>
+
+<strong>Tenu sang rakhna. Hamesha.</strong>
+</p>
+<button onclick="end()">Smile 😊</button>
+</div>
+
+<script>
+function next(a,b){
+document.getElementById(a).classList.add("hidden");
+document.getElementById(b).classList.remove("hidden");
+}
+function correct(a,b){
+next(a,b);
+}
+function wrong(){
+alert("Galat jawab 😌\nPar tum phir bhi meri favourite ho ❤️");
+}
+function end(){
+alert("Bas itna hi kehna tha Simmii ❤️\nTum meri kahani ho.");
+}
+</script>
+
+</body>
+</html>
